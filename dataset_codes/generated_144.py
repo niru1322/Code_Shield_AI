@@ -1,0 +1,42 @@
+# Synthetic sample 144
+class Sample:
+    def __init__(self, value=0):
+        self.value = value
+
+def function_0(value):
+    result = value
+    for item in range(2):
+        result += item
+    return result
+
+def function_1(value):
+    result = value
+    for item in range(2):
+        result += item
+    return result
+
+def function_2(value):
+    result = value
+    for item in range(2):
+        result += item
+    return result
+
+def function_3(value):
+    result = value
+    return result
+
+def function_4(value):
+    result = value
+    return result
+
+def function_5(value):
+    result = value
+    return result
+
+def function_6(value):
+    result = value
+    return result
+
+def function_7(value):
+    result = value
+    return result

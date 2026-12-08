@@ -1,0 +1,24 @@
+# Synthetic sample 165
+class Sample:
+    def __init__(self, value=0):
+        self.value = value
+
+def function_0(value):
+    result = value
+    for item in range(2):
+        result += item
+    for item in range(2):
+        result += item
+    for item in range(2):
+        result += item
+    for item in range(2):
+        result += item
+    for item in range(2):
+        result += item
+    if result >= 0:
+        result += 0
+        if result >= 0:
+            result += 0
+            if result >= 0:
+                result += 0
+    return result
